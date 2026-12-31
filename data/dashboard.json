@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:01:13+00:00",
+ "generated_at": "2026-12-31T17:54:33+00:00",
  "groups": [
   "Demand signals",
   "Fuel prices",
@@ -26,7 +26,7 @@
    "source_url": "https://trends.google.com/trends/explore?geo=US-CA-807&q=food%20bank",
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:01:11+00:00",
+   "fetched_at": "2026-12-31T17:54:32+00:00",
    "key": null,
    "points": [
     [
@@ -721,8 +721,8 @@
     ],
     [
      "2026-03-09",
-     43.0,
-     0.49,
+     44.0,
+     0.54,
      0
     ],
     [
@@ -794,7 +794,7 @@
     [
      "2026-06-01",
      55.0,
-     0.82,
+     0.81,
      0
     ],
     [
@@ -884,7 +884,7 @@
     [
      "2026-09-14",
      23.0,
-     -1.32,
+     -1.33,
      0
     ],
     [
@@ -895,14 +895,14 @@
     ],
     [
      "2026-09-28",
-     25.0,
-     -1.17,
+     26.0,
+     -1.11,
      0
     ],
     [
      "2026-10-05",
      24.0,
-     -1.22,
+     -1.23,
      0
     ],
     [
@@ -914,13 +914,13 @@
     [
      "2026-10-19",
      20.0,
-     -1.46,
+     -1.47,
      0
     ],
     [
      "2026-10-26",
      20.0,
-     -1.4,
+     -1.41,
      0
     ],
     [
@@ -932,25 +932,25 @@
     [
      "2026-11-09",
      23.0,
-     -1.36,
+     -1.37,
      0
     ],
     [
      "2026-11-16",
      31.0,
-     -0.67,
+     -0.68,
      0
     ],
     [
      "2026-11-23",
      25.0,
-     -1.12,
+     -1.13,
      0
     ],
     [
      "2026-11-30",
      26.0,
-     -1.0,
+     -1.01,
      0
     ],
     [
@@ -976,7 +976,7 @@
     "latest": 21.0,
     "latest_date": "2026-12-21",
     "recent_avg": 22.75,
-    "year_avg": 36.69230769230769,
+    "year_avg": 36.73076923076923,
     "recent_n": 4,
     "year_n": 52
    }
@@ -3687,7 +3687,7 @@
    "scale": 0.01,
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:00:39+00:00",
+   "fetched_at": "2026-12-31T17:54:01+00:00",
    "key": "USDA_AMS_API_KEY",
    "points": [
     [
@@ -4328,7 +4328,7 @@
    "scale": 0.01,
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:00:39+00:00",
+   "fetched_at": "2026-12-31T17:54:01+00:00",
    "key": "USDA_AMS_API_KEY",
    "points": [
     [
@@ -5363,7 +5363,7 @@
    "scale": 0.01,
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:00:39+00:00",
+   "fetched_at": "2026-12-31T17:54:01+00:00",
    "key": "USDA_AMS_API_KEY",
    "points": [
     [
@@ -6401,7 +6401,7 @@
    "source_url": "https://www.bls.gov/regions/west/consumerpriceindex_sanfrancisco.htm",
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:00:39+00:00",
+   "fetched_at": "2026-12-31T17:54:01+00:00",
    "key": null,
    "points": [
     [
@@ -16777,7 +16777,7 @@
    "fred_id": "WEI",
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:01:05+00:00",
+   "fetched_at": "2026-12-31T17:54:28+00:00",
    "key": null,
    "points": [
     [
@@ -18084,16 +18084,22 @@
     ],
     [
      "2026-12-14",
-     3.33,
-     1.33,
+     3.26,
+     1.14,
+     0
+    ],
+    [
+     "2026-12-21",
+     3.25,
+     1.08,
      0
     ]
    ],
    "stats": {
-    "latest": 3.33,
-    "latest_date": "2026-12-14",
-    "recent_avg": 3.1725,
-    "year_avg": 2.8442307692307693,
+    "latest": 3.25,
+    "latest_date": "2026-12-21",
+    "recent_avg": 3.0149999999999997,
+    "year_avg": 2.856923076923077,
     "recent_n": 4,
     "year_n": 52
    }
@@ -18115,7 +18121,7 @@
    "source_url": "https://www.bls.gov/lau/",
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:00:39+00:00",
+   "fetched_at": "2026-12-31T17:54:01+00:00",
    "key": null,
    "points": [
     [
@@ -18494,7 +18500,7 @@
    "source_url": "https://www.bls.gov/regions/west/consumerpriceindex_sanfrancisco.htm",
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:00:39+00:00",
+   "fetched_at": "2026-12-31T17:54:01+00:00",
    "key": null,
    "points": [
     [
@@ -18651,7 +18657,7 @@
    "source_url": "https://data.sfgov.org/Housing-and-Buildings/Eviction-Notices/5cei-gny5",
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:01:13+00:00",
+   "fetched_at": "2026-12-31T17:54:33+00:00",
    "key": null,
    "points": [
     [
@@ -19671,7 +19677,7 @@
    "source_url": "https://www.zillow.com/research/data/",
    "status": "live",
    "error": null,
-   "fetched_at": "2026-12-30T23:01:13+00:00",
+   "fetched_at": "2026-12-31T17:54:33+00:00",
    "key": null,
    "points": [
     [
@@ -21316,12 +21322,12 @@
   ],
   [
    "2026-12-14",
-   -0.28,
+   -0.26,
    0
   ],
   [
    "2026-12-21",
-   -0.15,
+   -0.29,
    0
   ]
  ]
